@@ -2107969,5 +2107969,3869 @@
         ]
       }
     }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/",
+    "site": "uk",
+    "pageType": "homepage",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2456,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7557
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1356
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1087
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 542,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.5243
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2083
+          },
+          {
+            "min": 500,
+            "proportion": 0.2674
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 17,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.5502
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.2567
+          },
+          {
+            "min": 25,
+            "proportion": 0.193
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/",
+    "site": "uk",
+    "pageType": "homepage",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2091,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.8066
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.0974
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0961
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 288,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6686
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1721
+          },
+          {
+            "min": 500,
+            "proportion": 0.1593
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 16,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.6045
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.2191
+          },
+          {
+            "min": 25,
+            "proportion": 0.1763
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/womens/c/C101",
+    "site": "uk",
+    "pageType": "category",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2806,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7056
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1468
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1477
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 723,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.4714
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2003
+          },
+          {
+            "min": 500,
+            "proportion": 0.3283
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 9,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7578
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1653
+          },
+          {
+            "min": 25,
+            "proportion": 0.0769
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/womens/c/C101",
+    "site": "uk",
+    "pageType": "category",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2897,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7065
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1334
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1601
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 463,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6069
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1612
+          },
+          {
+            "min": 500,
+            "proportion": 0.2319
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 11,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7227
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1318
+          },
+          {
+            "min": 25,
+            "proportion": 0.1455
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/mens/c/C102",
+    "site": "uk",
+    "pageType": "category",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 3095,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.6826
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1407
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1767
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 655,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.4903
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2009
+          },
+          {
+            "min": 500,
+            "proportion": 0.3088
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 9,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7799
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1516
+          },
+          {
+            "min": 25,
+            "proportion": 0.0685
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/mens/c/C102",
+    "site": "uk",
+    "pageType": "category",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 3008,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.693
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1332
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1738
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 518,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.5948
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1462
+          },
+          {
+            "min": 500,
+            "proportion": 0.259
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 7,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7649
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1259
+          },
+          {
+            "min": 25,
+            "proportion": 0.1093
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/offers/all-offers/fragrance-offers/c/W30050",
+    "site": "uk",
+    "pageType": "category",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2878,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.698
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1509
+          },
+          {
+            "min": 4000,
+            "proportion": 0.151
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 617,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.5026
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1982
+          },
+          {
+            "min": 500,
+            "proportion": 0.2993
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 13,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.673
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.2001
+          },
+          {
+            "min": 25,
+            "proportion": 0.1269
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/offers/all-offers/fragrance-offers/c/W30050",
+    "site": "uk",
+    "pageType": "category",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 3030,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.6937
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1272
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1791
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 268,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.7028
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1466
+          },
+          {
+            "min": 500,
+            "proportion": 0.1505
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 18,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.64
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1706
+          },
+          {
+            "min": 25,
+            "proportion": 0.1894
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/carolina-herrera/good-girl/eau-de-parfum-spray/p/23940EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2338,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7715
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1373
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0912
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 337,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6108
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2325
+          },
+          {
+            "min": 500,
+            "proportion": 0.1567
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 11,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7076
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.245
+          },
+          {
+            "min": 25,
+            "proportion": 0.0474
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/carolina-herrera/good-girl/eau-de-parfum-spray/p/23940EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2242,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7759
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1259
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0981
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 214,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.7374
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1409
+          },
+          {
+            "min": 500,
+            "proportion": 0.1217
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 5,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8754
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0623
+          },
+          {
+            "min": 25,
+            "proportion": 0.0623
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/dior/sauvage/eau-de-parfum-spray/p/65330EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2164,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7994
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1165
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0841
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 216,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.7299
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1722
+          },
+          {
+            "min": 500,
+            "proportion": 0.0979
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 5,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.9064
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0589
+          },
+          {
+            "min": 25,
+            "proportion": 0.0346
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/dior/sauvage/eau-de-parfum-spray/p/65330EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2377,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7789
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1362
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0848
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 220,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.7465
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1461
+          },
+          {
+            "min": 500,
+            "proportion": 0.1074
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 5,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8744
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0725
+          },
+          {
+            "min": 25,
+            "proportion": 0.0531
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/yves-saint-laurent/libre/eau-de-parfum-spray/p/34300EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2176,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.8035
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1262
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0703
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 344,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6231
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2081
+          },
+          {
+            "min": 500,
+            "proportion": 0.1688
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 11,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7122
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.2461
+          },
+          {
+            "min": 25,
+            "proportion": 0.0418
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/yves-saint-laurent/libre/eau-de-parfum-spray/p/34300EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2340,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7967
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1317
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0716
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 200,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.7515
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1016
+          },
+          {
+            "min": 500,
+            "proportion": 0.1469
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 4,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8967
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0542
+          },
+          {
+            "min": 25,
+            "proportion": 0.0491
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/hugo-boss/boss-bottled-night/eau-de-toilette-spray/p/75290EDTJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2366,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7743
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1354
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0903
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 356,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6173
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2042
+          },
+          {
+            "min": 500,
+            "proportion": 0.1785
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 11,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7132
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.2268
+          },
+          {
+            "min": 25,
+            "proportion": 0.0599
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/hugo-boss/boss-bottled-night/eau-de-toilette-spray/p/75290EDTJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2476,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7572
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1649
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0779
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 145,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.8262
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1062
+          },
+          {
+            "min": 500,
+            "proportion": 0.0676
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 6,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.853
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0508
+          },
+          {
+            "min": 25,
+            "proportion": 0.0962
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/chanel/coco-mademoiselle/eau-de-parfum-spray/p/15350EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2392,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7689
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1461
+          },
+          {
+            "min": 4000,
+            "proportion": 0.085
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 242,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.7083
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.191
+          },
+          {
+            "min": 500,
+            "proportion": 0.1007
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 4,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8966
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0691
+          },
+          {
+            "min": 25,
+            "proportion": 0.0343
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/chanel/coco-mademoiselle/eau-de-parfum-spray/p/15350EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/chanel/bleu-de-chanel/eau-de-parfum-spray/p/64060EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2189,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7931
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1335
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0734
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 192,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.7598
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1627
+          },
+          {
+            "min": 500,
+            "proportion": 0.0775
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 4,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8983
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0653
+          },
+          {
+            "min": 25,
+            "proportion": 0.0364
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/chanel/bleu-de-chanel/eau-de-parfum-spray/p/64060EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2569,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7459
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.15
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1041
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 111,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.8204
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1041
+          },
+          {
+            "min": 500,
+            "proportion": 0.0755
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 6,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8159
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0901
+          },
+          {
+            "min": 25,
+            "proportion": 0.0941
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/dior/miss-dior/eau-de-parfum-spray/p/17800EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2218,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7893
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.123
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0877
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 217,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.7362
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1723
+          },
+          {
+            "min": 500,
+            "proportion": 0.0915
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 5,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.915
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.052
+          },
+          {
+            "min": 25,
+            "proportion": 0.033
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/dior/miss-dior/eau-de-parfum-spray/p/17800EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2650,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.714
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1689
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1171
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 121,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.8505
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.0498
+          },
+          {
+            "min": 500,
+            "proportion": 0.0997
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 5,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.9234
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0517
+          },
+          {
+            "min": 25,
+            "proportion": 0.0249
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/prada/paradoxe/eau-de-parfum-refillable-spray/p/31740EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2012,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.8297
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1063
+          },
+          {
+            "min": 4000,
+            "proportion": 0.064
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 318,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6454
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1968
+          },
+          {
+            "min": 500,
+            "proportion": 0.1578
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 13,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.6639
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.2743
+          },
+          {
+            "min": 25,
+            "proportion": 0.0619
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/prada/paradoxe/eau-de-parfum-refillable-spray/p/31740EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2129,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.809
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1049
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0861
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 114,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.8653
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.0966
+          },
+          {
+            "min": 500,
+            "proportion": 0.0381
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 6,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8658
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.087
+          },
+          {
+            "min": 25,
+            "proportion": 0.0473
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/tom-ford/black-orchid/eau-de-parfum-spray/p/27600EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2442,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7562
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1452
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0986
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 361,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6113
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2039
+          },
+          {
+            "min": 500,
+            "proportion": 0.1848
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 8,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7995
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1686
+          },
+          {
+            "min": 25,
+            "proportion": 0.0318
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/tom-ford/black-orchid/eau-de-parfum-spray/p/27600EDPJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2258,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.8042
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1389
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0569
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 111,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.84
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1197
+          },
+          {
+            "min": 500,
+            "proportion": 0.0403
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 7,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.777
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1678
+          },
+          {
+            "min": 25,
+            "proportion": 0.0552
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/dior/sauvage/eau-de-toilette-spray/p/65330EDTJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2356,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7715
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1294
+          },
+          {
+            "min": 4000,
+            "proportion": 0.099
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 234,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.7085
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1875
+          },
+          {
+            "min": 500,
+            "proportion": 0.1041
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 5,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.911
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0599
+          },
+          {
+            "min": 25,
+            "proportion": 0.0291
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/dior/sauvage/eau-de-toilette-spray/p/65330EDTJU",
+    "site": "uk",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 3054,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.6863
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1373
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1765
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 156,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.8499
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.0719
+          },
+          {
+            "min": 500,
+            "proportion": 0.0782
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 6,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.9218
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.035
+          },
+          {
+            "min": 25,
+            "proportion": 0.0431
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie",
+    "site": "ie",
+    "pageType": "homepage",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2853,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7072
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1349
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1579
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 609,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.4737
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2228
+          },
+          {
+            "min": 500,
+            "proportion": 0.3034
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 24,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.4121
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.3392
+          },
+          {
+            "min": 25,
+            "proportion": 0.2487
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie",
+    "site": "ie",
+    "pageType": "homepage",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2349,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7579
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1182
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1239
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 255,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6992
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1787
+          },
+          {
+            "min": 500,
+            "proportion": 0.1221
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 20,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.6105
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1989
+          },
+          {
+            "min": 25,
+            "proportion": 0.1906
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/womens/c/C101",
+    "site": "ie",
+    "pageType": "category",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 4732,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.545
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1456
+          },
+          {
+            "min": 4000,
+            "proportion": 0.3095
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 1054,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.3725
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1876
+          },
+          {
+            "min": 500,
+            "proportion": 0.4399
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 11,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7161
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1921
+          },
+          {
+            "min": 25,
+            "proportion": 0.0918
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/womens/c/C101",
+    "site": "ie",
+    "pageType": "category",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/mens/c/C102",
+    "site": "ie",
+    "pageType": "category",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 4716,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.5422
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.126
+          },
+          {
+            "min": 4000,
+            "proportion": 0.3318
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 1166,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.3542
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1872
+          },
+          {
+            "min": 500,
+            "proportion": 0.4587
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 9,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7796
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1402
+          },
+          {
+            "min": 25,
+            "proportion": 0.0802
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/mens/c/C102",
+    "site": "ie",
+    "pageType": "category",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/offers/all-offers/fragrance-offers/c/W30050",
+    "site": "ie",
+    "pageType": "category",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 3264,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.6423
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1699
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1878
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 756,
+        "category": "SLOW",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.4658
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1982
+          },
+          {
+            "min": 500,
+            "proportion": 0.336
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 11,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7006
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.169
+          },
+          {
+            "min": 25,
+            "proportion": 0.1303
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/offers/all-offers/fragrance-offers/c/W30050",
+    "site": "ie",
+    "pageType": "category",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 3420,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.6364
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.2027
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1609
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 279,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6622
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1979
+          },
+          {
+            "min": 500,
+            "proportion": 0.1399
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 15,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.6411
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.2068
+          },
+          {
+            "min": 25,
+            "proportion": 0.1521
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/carolina-herrera/good-girl/eau-de-parfum-spray/p/23940EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2504,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7463
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1398
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1139
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 335,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.5898
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2577
+          },
+          {
+            "min": 500,
+            "proportion": 0.1525
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 5,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8671
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.091
+          },
+          {
+            "min": 25,
+            "proportion": 0.0419
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/carolina-herrera/good-girl/eau-de-parfum-spray/p/23940EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/dior/sauvage/eau-de-parfum-spray/p/65330EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2454,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7577
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1553
+          },
+          {
+            "min": 4000,
+            "proportion": 0.087
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 369,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.5933
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2367
+          },
+          {
+            "min": 500,
+            "proportion": 0.1701
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 5,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8925
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0622
+          },
+          {
+            "min": 25,
+            "proportion": 0.0453
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/dior/sauvage/eau-de-parfum-spray/p/65330EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/yves-saint-laurent/libre/eau-de-parfum-spray/p/34300EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2711,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7209
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.173
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1062
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 297,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6148
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2661
+          },
+          {
+            "min": 500,
+            "proportion": 0.1191
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 4,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8622
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0929
+          },
+          {
+            "min": 25,
+            "proportion": 0.0449
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/yves-saint-laurent/libre/eau-de-parfum-spray/p/34300EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/hugo-boss/boss-bottled-night/eau-de-toilette-spray/p/75290EDTJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2581,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7398
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1567
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1035
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 303,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.5879
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2692
+          },
+          {
+            "min": 500,
+            "proportion": 0.1429
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 7,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8034
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.113
+          },
+          {
+            "min": 25,
+            "proportion": 0.0836
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/hugo-boss/boss-bottled-night/eau-de-toilette-spray/p/75290EDTJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/chanel/coco-mademoiselle/eau-de-parfum-spray/p/15350EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2615,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7362
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1382
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1255
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 293,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6308
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2367
+          },
+          {
+            "min": 500,
+            "proportion": 0.1325
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 4,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.885
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0615
+          },
+          {
+            "min": 25,
+            "proportion": 0.0534
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/chanel/coco-mademoiselle/eau-de-parfum-spray/p/15350EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2302,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7811
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1104
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1084
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 153,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.8285
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.0888
+          },
+          {
+            "min": 500,
+            "proportion": 0.0827
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 6,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7992
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0345
+          },
+          {
+            "min": 25,
+            "proportion": 0.1663
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/chanel/bleu-de-chanel/eau-de-parfum-spray/p/64060EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2835,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7128
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1745
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1127
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 286,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6381
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2175
+          },
+          {
+            "min": 500,
+            "proportion": 0.1444
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 4,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8973
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0533
+          },
+          {
+            "min": 25,
+            "proportion": 0.0494
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/chanel/bleu-de-chanel/eau-de-parfum-spray/p/64060EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/dior/miss-dior/eau-de-parfum-spray/p/17800EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2663,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7247
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1521
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1231
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 441,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.5721
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2019
+          },
+          {
+            "min": 500,
+            "proportion": 0.226
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 12,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7049
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.1771
+          },
+          {
+            "min": 25,
+            "proportion": 0.118
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/dior/miss-dior/eau-de-parfum-spray/p/17800EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/prada/paradoxe/eau-de-parfum-refillable-spray/p/31740EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2307,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7797
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1341
+          },
+          {
+            "min": 4000,
+            "proportion": 0.0862
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 282,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6542
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2325
+          },
+          {
+            "min": 500,
+            "proportion": 0.1133
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 4,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8749
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0829
+          },
+          {
+            "min": 25,
+            "proportion": 0.0422
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/prada/paradoxe/eau-de-parfum-refillable-spray/p/31740EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/tom-ford/black-orchid/eau-de-parfum-spray/p/27600EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 3015,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.6379
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.2344
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1277
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 265,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.6547
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2094
+          },
+          {
+            "min": 500,
+            "proportion": 0.1359
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 4,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.8843
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0846
+          },
+          {
+            "min": 25,
+            "proportion": 0.0311
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/tom-ford/black-orchid/eau-de-parfum-spray/p/27600EDPJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/dior/sauvage/eau-de-toilette-spray/p/65330EDTJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "mobile",
+    "field": {
+      "LCP": {
+        "percentile": 2648,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.7211
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1689
+          },
+          {
+            "min": 4000,
+            "proportion": 0.11
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 384,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.5687
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.2633
+          },
+          {
+            "min": 500,
+            "proportion": 0.168
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 5,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.907
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.0573
+          },
+          {
+            "min": 25,
+            "proportion": 0.0357
+          }
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T15:08:36.354Z",
+    "url": "https://www.theperfumeshop.com/ie/dior/sauvage/eau-de-toilette-spray/p/65330EDTJU",
+    "site": "ie",
+    "pageType": "pdp",
+    "strategy": "desktop",
+    "field": {
+      "LCP": {
+        "percentile": 2540,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 2500,
+            "proportion": 0.736
+          },
+          {
+            "min": 2500,
+            "max": 4000,
+            "proportion": 0.1469
+          },
+          {
+            "min": 4000,
+            "proportion": 0.1172
+          }
+        ]
+      },
+      "INP": {
+        "percentile": 223,
+        "category": "AVERAGE",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 200,
+            "proportion": 0.724
+          },
+          {
+            "min": 200,
+            "max": 500,
+            "proportion": 0.1497
+          },
+          {
+            "min": 500,
+            "proportion": 0.1263
+          }
+        ]
+      },
+      "CLS": {
+        "percentile": 10,
+        "category": "FAST",
+        "distributions": [
+          {
+            "min": 0,
+            "max": 10,
+            "proportion": 0.7341
+          },
+          {
+            "min": 10,
+            "max": 25,
+            "proportion": 0.129
+          },
+          {
+            "min": 25,
+            "proportion": 0.1369
+          }
+        ]
+      }
+    }
   }
 ]
